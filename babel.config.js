@@ -4,8 +4,7 @@ module.exports = function (api) {
     presets: ["babel-preset-expo"],
     plugins: [
       "nativewind/babel",
-      // 👇 Este plugin es importante con expo-router
-      require.resolve("expo-router/babel"),
+      "expo-router/babel", // sin require.resolve
     ],
   };
 };
